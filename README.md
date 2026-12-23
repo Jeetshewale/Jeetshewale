@@ -28,17 +28,7 @@
 ### [DocAssist — AI Document Assistant with Verified Citations](https://github.com/Jeetshewale/DocAssistant)
 Ask questions about your PDF and Word files and get short answers where every fact cites its page.
 - **Key Features:** agent loop and tools written from scratch, RAG with PostgreSQL + pgvector, JWT auth with per-document access, prompt-injection and PII guardrails, citation checking, tracing and an eval suite (100% on 11 cases), 187 automated tests in CI.
-- **Links:** [Live Demo](https://doc-assistant-delta.vercel.app) · [Source Code](https://github.com/Jeetshewale/DocAssistant)
- 
-### [CrisisIQ — AI-Powered Crisis Response Platform](https://github.com/Jeetshewale/CrisisIQ)
-Citizens report incidents; a multi-agent CrewAI crew turns each report into an action plan, shown live to responders.
-- **Key Features:** CrewAI multi-agent crew with a RAG Policy Agent that cites protocols, FastAPI + React, real-time updates over WebSockets, live OpenStreetMap incident map, P1–P4 prioritization, JWT roles.
-- **Repository:** [Explore Source Code](https://github.com/Jeetshewale/CrisisIQ)
- 
-### [Customer Shopping Behavior & Revenue Analysis](https://github.com/Jeetshewale/Customer-Behavior-Analysis)
-Analysis of 3,900 customer transactions to find revenue trends, discount impact and high-value segments.
-- **Key Features:** data cleaning and analysis in Python (Pandas) and SQL, and an interactive Power BI dashboard of key KPIs.
-- **Repository:** [Explore Source Code](https://github.com/Jeetshewale/Customer-Behavior-Analysis)
+- **Links:** [Live Demo](https://doc-assistant-delta.vercel.app) · [Source Code](https://github.com/Jeetshewale/DocAssistant
  
 ---
  
